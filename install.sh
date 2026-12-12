@@ -23,7 +23,6 @@ EOF
  chmod 600 "$APP_DIR/config.json"
 }
 
-# চেক করবে systemd আছে কিনা
 has_systemd(){ command -v systemctl >/dev/null 2>&1 && [[ "$(id -u)" == 0 ]] && systemctl is-system-running >/dev/null 2>&1; }
 
 service_install(){
